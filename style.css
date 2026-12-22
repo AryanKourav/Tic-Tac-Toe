@@ -19,7 +19,7 @@ header{
 }
 
 .gameBoard{
-    display: grid;
+    display: none;
     
     grid-template-columns: repeat(3, 100px);
     grid-template-rows: repeat(3, 100px);
@@ -40,8 +40,29 @@ header{
 .player{
     margin-top: 15px;
     font-size: 30px;
+    display: none;
 }
 
 .scoreboard {
     font-size: 25px;
+    display: none;
 }
+
+.turn-result {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    color: #E9ECEF;
+}
+
+.Btn {
+    margin: 15px ;
+    width: 140px;
+    height: 40px;
+    font-size: 25px;
+    border-radius: 10px;
+    border:1px  #FB5607;
+    background-color: #FB5607;
+    color: #E9ECEF;
+}
+
