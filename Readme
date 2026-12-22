@@ -12,7 +12,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript as part of [The 
 ## Technologies Used
 - HTML
 - CSS
-- JavaScript (DOM Manipulation, Factory Functions, IIFEs, and Modules)
+- JavaScript
 
 ## How to Play
 1. Open the game in your browser.
